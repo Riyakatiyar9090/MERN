@@ -1,0 +1,35 @@
+Express.js is a web framework for Node.js used to create servers and APIs easily.
+
+command to install express.js ->  npm install express --save
+
+if you want to create by your own --->
+npm init
+then
+Press ^C at any time to quit.
+package name: (express_js) express_js
+version: (1.0.0)                                                       
+description: learning express.js                                       
+entry point: (index.js)                                                
+test command:                                                          
+git repository:
+keywords:
+author:                                                                
+license: (ISC)
+type: (commonjs)                                                       
+About to write to D:\Express_js\package.json:
+
+{
+  "name": "express_js",
+  "version": "1.0.0",
+  "description": "learning express.js",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
+
+
+Is this OK? (yes)
